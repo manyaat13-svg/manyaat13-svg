@@ -1,10 +1,6 @@
- <!-- M A N Y A   D U B E Y | MIDNIGHT BURGUNDY -->
+ <div align="center">
 
-<div align="center">
-
-<h1>𝕄𝕒𝕟𝕪𝕒 𝔻𝕦𝕓𝕖𝕪</h1>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:24151D,50:482333,100:793D50&height=160&section=header&text=AI%20%26%20ML%20UNDERGRADUATE&font=Rye&fontSize=28&fontColor=F2E8E4&fontAlignY=55&desc=curiosity%20in%20mind%20%7C%20code%20in%20progress&descSize=15&descColor=D9A8AE&descAlignY=78" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:24151D,50:482333,100:793D50&height=230&section=header&text=%F0%9D%95%84%F0%9D%95%92%F0%9D%95%9F%F0%9D%95%AA%F0%9D%95%92%20%F0%9D%94%BB%F0%9D%95%A6%F0%9D%95%93%F0%9D%95%96%F0%9D%95%AA&font=Rye&fontSize=48&fontColor=F2E8E4&fontAlignY=40&desc=AI%20%26%20ML%20UNDERGRADUATE%20%7C%20CURIOSITY%20IN%20MIND%2C%20CODE%20IN%20PROGRESS&descSize=13&descColor=D9A8AE&descAlignY=65" />
 
 <br/>
 
@@ -23,10 +19,6 @@
 <img src="https://komarev.com/ghpvc/?username=manyaat13-svg&label=PROFILE%20VIEWS&color=793D50&style=flat" />
 
 </div>
-
----
-
-<a id="about"></a>
 
 ## 01 / A LITTLE ABOUT ME
 
