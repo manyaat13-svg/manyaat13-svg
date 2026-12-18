@@ -1,100 +1,145 @@
-
-<!-- MIDNIGHT BURGUNDY | Manya's GitHub Profile -->
+ <!-- M A N Y A   D U B E Y | MIDNIGHT BURGUNDY -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:24151D,50:482333,100:793D50&height=180&section=header&text=Manya%20Dubey&fontSize=55&fontColor=F2E8E4&fontAlignY=45&desc=building%20things%20%7C%20learning%20endlessly&descSize=15&descColor=D9A8AE&descAlignY=70" width="100%" />
+<h1>𝕄𝕒𝕟𝕪𝕒 𝔻𝕦𝕓𝕖𝕪</h1>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:24151D,50:482333,100:793D50&height=160&section=header&text=AI%20%26%20ML%20UNDERGRADUATE&font=Rye&fontSize=28&fontColor=F2E8E4&fontAlignY=55&desc=curiosity%20in%20mind%20%7C%20code%20in%20progress&descSize=15&descColor=D9A8AE&descAlignY=78" />
 
 <br/>
 
-**AI & ML UNDERGRADUATE · ASPIRING SOFTWARE ENGINEER**
-
-*Curiosity-driven. Code-powered. Always evolving.*
+*Building things, breaking things, learning things.*
 
 <br/>
 
-[About](#-about-me) · [Tech Stack](#-my-toolkit) · [Projects](#-selected-work) · [Goals](#-currently-exploring)
+<a href="#about">ABOUT</a> ✦
+<a href="#toolkit">TOOLKIT</a> ✦
+<a href="#projects">PROJECTS</a> ✦
+<a href="#journey">JOURNEY</a> ✦
+<a href="#connect">CONNECT</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=manyaat13-svg&label=PROFILE%20VIEWS&color=793D50&style=flat" />
 
 </div>
 
 ---
 
-## ✳ About Me
+<a id="about"></a>
 
-Hey! I'm Manya, a first-year B.Tech student specialising in Artificial Intelligence & Machine Learning.
+## 01 / A LITTLE ABOUT ME
 
-I'm interested in understanding how technology works, creating useful things and constantly experimenting with new ideas.
+Hey! I'm **𝕄𝕒𝕟𝕪𝕒**, a first-year B.Tech student specialising in Artificial Intelligence & Machine Learning.
 
-- 🎓 Currently exploring AI & Machine Learning.
-- 💻 Learning programming and software development.
-- 🌱 Exploring open-source development.
-- 🚀 Interested in building practical, creative projects.
+I'm interested in understanding how technology works, building useful things and turning random ideas into actual projects.
 
-> "Learning by building, one project at a time."
+- 🎓 Pursuing B.Tech in AI & ML.
+- 💻 Exploring software and web development.
+- 🧠 Interested in Artificial Intelligence and Machine Learning.
+- 🌱 Learning about open-source development.
+- 🚀 Always experimenting with new ideas.
 
-## ⌘ My Toolkit
+> I believe the best way to learn something is to build with it.
 
-**Languages & Development**
+---
 
-![Python](https://img.shields.io/badge/Python-24151D?style=for-the-badge&logo=python&logoColor=D9A8AE)
-![Java](https://img.shields.io/badge/Java-482333?style=for-the-badge&logo=openjdk&logoColor=F2E8E4)
-![C++](https://img.shields.io/badge/C%2B%2B-793D50?style=for-the-badge&logo=cplusplus&logoColor=F2E8E4)
-![HTML5](https://img.shields.io/badge/HTML5-482333?style=for-the-badge&logo=html5&logoColor=F2E8E4)
-![CSS3](https://img.shields.io/badge/CSS3-793D50?style=for-the-badge&logo=css3&logoColor=F2E8E4)
+<a id="toolkit"></a>
 
-**Tools**
+## 02 / MY TOOLKIT
 
-![Git](https://img.shields.io/badge/Git-24151D?style=for-the-badge&logo=git&logoColor=D9A8AE)
-![GitHub](https://img.shields.io/badge/GitHub-482333?style=for-the-badge&logo=github&logoColor=F2E8E4)
-![VS Code](https://img.shields.io/badge/VS%20Code-793D50?style=for-the-badge&logo=visualstudiocode&logoColor=F2E8E4)
+**Languages**
 
-## ◈ Selected Work
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js&theme=dark" />
+</p>
 
-<details>
-<summary><b>01 — Campus Connect</b> · Student-focused web project</summary>
+**Tools & Platforms**
 
-A project developed during a technology workshop.
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+</p>
+
+---
+
+<a id="projects"></a>
+
+## 03 / SELECTED WORK
+
+A collection of things I've built, experimented with and learned from.
+
+### ◈ Campus Connect
+
+A student-focused web project developed during a technology workshop.
 
 - Focus: Student connectivity
-- Repository: [Explore Campus Connect](https://github.com/manyaat13-svg/campus-connect)
+- Repository: [Explore project →](https://github.com/manyaat13-svg/campus-connect)
 
-</details>
+### ◈ More projects coming soon
+
+Currently exploring new ideas and working towards building more independent projects.
+
+---
+
+<a id="journey"></a>
+
+## 04 / MY DEVELOPER JOURNEY
+
+A few things I'm working towards:
+
+- [ ] Build meaningful independent projects.
+- [ ] Improve my problem-solving skills.
+- [ ] Make consistent open-source contributions.
+- [ ] Explore AI and Machine Learning.
+- [ ] Participate in developer communities.
+- [ ] Secure my first internship.
 
 <details>
-<summary><b>02 — What's next?</b> · Currently exploring</summary>
+<summary><b>What am I currently learning?</b></summary>
 
-I'm continuously experimenting with new ideas and working towards building more independent projects.
-
-</details>
-
-## ⟡ Currently Exploring
-
-- Artificial Intelligence & Machine Learning
-- Backend Development
-- Open Source Contributions
-- Problem Solving
-- Building useful software
-
-## ⌘ A little more about my journey
-
-<details>
-<summary><b>Things I'm working towards</b></summary>
-
-- Building meaningful independent projects.
-- Becoming comfortable with software development.
-- Contributing to open-source communities.
-- Exploring opportunities to learn from developers worldwide.
+I'm focusing on strengthening my programming fundamentals, understanding software development workflows and learning how to build projects independently.
 
 </details>
 
 ---
 
+## 05 / GITHUB STATISTICS
+
 <div align="center">
 
-### Let's connect & create something interesting.
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=manyaat13-svg&show_icons=true&hide_border=true&bg_color=24151D&title_color=D9A8AE&icon_color=C47B91&text_color=F2E8E4&rank_icon=github" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-24151D?style=for-the-badge&logo=github&logoColor=F2E8E4)](https://github.com/manyaat13-svg)
+<br/><br/>
 
-<sub>Designed with curiosity and a little burgundy. ♡</sub>
+<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manyaat13-svg&layout=compact&hide_border=true&bg_color=24151D&title_color=D9A8AE&text_color=F2E8E4" />
+
+<br/><br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=manyaat13-svg&hide_border=true&background=24151D&ring=D9A8AE&fire=C47B91&currStreakLabel=D9A8AE&sideLabels=F2E8E4&dates=BCA8AE&currStreakNum=F2E8E4&sideNums=F2E8E4" />
 
 </div>
+
+---
+
+<a id="connect"></a>
+
+## 06 / LET'S CONNECT
+
+I'm always happy to connect with fellow developers, learn from others and explore interesting projects.
+
+<div align="center">
+
+<a href="https://github.com/manyaat13-svg">
+<img src="https://img.shields.io/badge/GitHub-24151D?style=for-the-badge&logo=github&logoColor=F2E8E4" />
+</a>
+
+<!-- Add your LinkedIn URL when ready -->
+
+<br/><br/>
+
+*Made with curiosity, creativity & a little burgundy.*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:793D50,50:482333,100:24151D&height=90&section=footer" width="100%" />
+
+</div>
+
