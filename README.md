@@ -50,6 +50,12 @@ A study and productivity web app designed to bring tasks, schedules, focus sessi
 
 [Explore StudyFlow ↗](https://github.com/manyaat13-svg/StudyFlow)
 
+   🌐 Live Demo
+
+   **[Open StudyFlow ↗](https://manyaat13-svg.github.io/StudyFlow/)**
+
+   Explore the live version of StudyFlow!
+
 `HTML` `CSS` `JavaScript`
 
 ### 02. Campus Connect
