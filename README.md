@@ -10,8 +10,6 @@
 
 > AI &amp; ML Undergraduate | Python Developer | Open Source Enthusiast 🚀
 
-- 👥 **1** followers · **1** following
-
 **Open to:** thoughtful collaboration and useful open source
 
 ## Proof at a glance
@@ -32,6 +30,12 @@
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/projects?username=manyaat13-svg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291475823%3Fu%3D280fa1f6fe9822b5cb71c71061975b3717eb4176%26v%3D4" alt="manyaat13-svg projects visual" />
+</p>
+
+## Activity
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=manyaat13-svg&theme=neon" alt="manyaat13-svg contribution activity" />
 </p>
 
 ## Let’s connect
