@@ -1,28 +1,45 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=manyaat13-svg&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=manyaat13-svg&mode=dark&v=2026-11-11" width="100%" alt="Manya's repositories as an aquarium" />
-</picture>
+## Profile snapshot
 
-<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=manyaat13-svg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291475823%3Fu%3D280fa1f6fe9822b5cb71c71061975b3717eb4176%26v%3D4" alt="manyaat13-svg hero visual" />
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=manyaat13-svg&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-about?username=manyaat13-svg&mode=dark&v=2026-11-11" width="100%" alt="About Manya: AI &amp;amp; ML Undergraduate | Python Developer | Open Source Enthusiast" />
-</picture>
+**Manya** · Frontend or full-stack engineer
 
-<a href="https://github.com/manyaat13-svg/Travora"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=manyaat13-svg&i=0&r=Travora&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=manyaat13-svg&i=0&r=Travora&mode=dark&v=2026-11-11" width="49%" alt="Travora: AI-powered intelligent travel planning platform" /></picture></a> <a href="https://github.com/manyaat13-svg/JavaScript"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=manyaat13-svg&i=1&r=JavaScript&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=manyaat13-svg&i=1&r=JavaScript&mode=dark&v=2026-11-11" width="49%" alt="JavaScript: Javascript learnings" /></picture></a>
-<a href="https://github.com/manyaat13-svg/Code_Learnings"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=manyaat13-svg&i=2&r=Code_Learnings&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=manyaat13-svg&i=2&r=Code_Learnings&mode=dark&v=2026-11-11" width="49%" alt="Code_Learnings: Python and Web development  " /></picture></a> <a href="https://github.com/manyaat13-svg/StudyFlow"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=manyaat13-svg&i=3&r=StudyFlow&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=manyaat13-svg&i=3&r=StudyFlow&mode=dark&v=2026-11-11" width="49%" alt="StudyFlow: StudyFlow is a thoughtfully designed study and productivity web app that brings tasks, schedules, focus sessions, and academic progress together in one place — helping students stay organized, focused, and in control of their learning journey." /></picture></a>
+## About
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=manyaat13-svg&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-stack?username=manyaat13-svg&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, HTML, CSS, Python" />
-</picture>
+> AI &amp; ML Undergraduate | Python Developer | Open Source Enthusiast 🚀
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=manyaat13-svg&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-log?username=manyaat13-svg&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+- 👥 **1** followers · **1** following
+
+**Open to:** thoughtful collaboration and useful open source
+
+## Proof at a glance
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=manyaat13-svg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291475823%3Fu%3D280fa1f6fe9822b5cb71c71061975b3717eb4176%26v%3D4" alt="manyaat13-svg stats visual" />
+</p>
+
+<p><code>34 contributions</code> · <code>5 day streak</code></p>
+
+## Core toolkit
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=manyaat13-svg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291475823%3Fu%3D280fa1f6fe9822b5cb71c71061975b3717eb4176%26v%3D4" alt="manyaat13-svg stack visual" />
+</p>
+
+## Selected work
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=manyaat13-svg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291475823%3Fu%3D280fa1f6fe9822b5cb71c71061975b3717eb4176%26v%3D4" alt="manyaat13-svg projects visual" />
+</p>
+
+## Let’s connect
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=manyaat13-svg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291475823%3Fu%3D280fa1f6fe9822b5cb71c71061975b3717eb4176%26v%3D4" alt="manyaat13-svg social visual" />
+</p>
 
 <a href="https://github.com/manyaat13-svg">GitHub</a>
 
-
+<p align="center"><sub>Manya · <a href="https://www.gitskins.com/readme-generator?template=community-student-hiring-k91x">student hiring</a> template by <a href="https://www.gitskins.com/creators/Mgeorgievska">@Mgeorgievska</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
