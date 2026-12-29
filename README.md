@@ -1,92 +1,27 @@
- <div align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=manyaat13-svg"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=manyaat13-svg&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=manyaat13-svg&mode=dark&v=2026-11-11" width="100%" alt="Manya's code pet" />
+</picture></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101A30,50:263D66,100:354D75&height=160&section=header&text=𝓜𝓪𝓷𝔂𝓪%20𝓓𝓾𝓫𝓮𝔂&fontSize=45&fontColor=F3F0FA&fontAlignY=50&desc=CURIOUS%20BY%20NATURE%20%20✦%20%20CREATIVE%20BY%20CHOICE&descSize=12&descAlignY=78&descColor=8FE8F2" width="100%" />
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-# Hey, I'm Manya! ✦
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=manyaat13-svg&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=manyaat13-svg&mode=dark&v=2026-11-11" width="100%" alt="About Manya: AI &amp;amp; ML Undergraduate | Python Developer | Open Source Enthusiast" />
+</picture>
 
-**First-Year B.Tech Student | AI & Machine Learning**
+<a href="https://github.com/manyaat13-svg/Travora"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=manyaat13-svg&i=0&r=Travora&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=manyaat13-svg&i=0&r=Travora&mode=dark&v=2026-11-11" width="49%" alt="Travora: AI-powered intelligent travel planning platform" /></picture></a> <a href="https://github.com/manyaat13-svg/JavaScript"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=manyaat13-svg&i=1&r=JavaScript&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=manyaat13-svg&i=1&r=JavaScript&mode=dark&v=2026-11-11" width="49%" alt="JavaScript: Javascript learnings" /></picture></a>
+<a href="https://github.com/manyaat13-svg/Code_Learnings"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=manyaat13-svg&i=2&r=Code_Learnings&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=manyaat13-svg&i=2&r=Code_Learnings&mode=dark&v=2026-11-11" width="49%" alt="Code_Learnings: Python and Web development  " /></picture></a> <a href="https://github.com/manyaat13-svg/StudyFlow"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=manyaat13-svg&i=3&r=StudyFlow&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=manyaat13-svg&i=3&r=StudyFlow&mode=dark&v=2026-11-11" width="49%" alt="StudyFlow: StudyFlow is a thoughtfully designed study and productivity web app that brings tasks, schedules, focus sessions, and academic progress together in one place — helping students stay organized, focused, and in control of their learning journey." /></picture></a>
 
-*Building things, breaking patterns, and figuring out what's possible.*
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=manyaat13-svg&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=manyaat13-svg&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, HTML, CSS, Python" />
+</picture>
 
-[![GitHub](https://img.shields.io/badge/GitHub-101A30?style=for-the-badge&logo=github&logoColor=F3F0FA)](https://github.com/manyaat13-svg)
-![Profile Views](https://komarev.com/ghpvc/?username=manyaat13-svg&style=for-the-badge&color=263D66)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=manyaat13-svg&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=manyaat13-svg&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-</div>
+<a href="https://github.com/manyaat13-svg">GitHub</a>
 
----
-
-## ✦ A little about me
-
-I'm a first-year engineering student exploring the intersection of technology, logic, and creativity.
-
-- Currently exploring **Artificial Intelligence & Machine Learning**
-- Learning by building projects and experimenting with ideas.
-- Interested in **Web Development, AI, and Open Source**.
-- Always curious about how things work and how they can work better.
-
-> Somewhere between logic, imagination, and a thousand ideas.
-
----
-## ✦ Languages & Tools
-
-<div align="left">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" height="65" />
-
-### Tools I Use
-
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" height="55" />
-
-</div>
-
-## ✦ Things I've built
-
-### 01. StudyFlow
-**An independent project**
-
-A study and productivity web app designed to bring tasks, schedules, focus sessions, and academic progress together in one place.
-
-[Explore StudyFlow ↗](https://github.com/manyaat13-svg/StudyFlow)
-
-   🌐 Live Demo
-
-   **[Open StudyFlow ↗](https://manyaat13-svg.github.io/StudyFlow/)**
-
-   Explore the live version of StudyFlow!
-
-`HTML` `CSS` `JavaScript`
-
-### 02. Campus Connect
-**Workshop project**
-
-A student-focused project built during a collaborative development workshop.
-
-[Explore Campus Connect ↗](https://github.com/manyaat13-svg/campus-connect)
-
----
-
-## ✦ GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=manyaat13-svg&show_icons=true&hide_border=true&bg_color=101A30&title_color=8FE8F2&text_color=F3F0FA&icon_color=C9BDF2" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manyaat13-svg&layout=compact&hide_border=true&bg_color=101A30&title_color=8FE8F2&text_color=F3F0FA" width="41%" />
-
-<img src="https://streak-stats.demolab.com?user=manyaat13-svg&hide_border=true&background=101A30&ring=8FE8F2&fire=C9BDF2&currStreakLabel=F3F0FA&sideLabels=F3F0FA&dates=9BAAC6" width="65%" />
-
-</div>
-
----
-
-<div align="center">
-
-### ✦ A work in progress, always.
-
-*Learning isn't linear. Neither is creativity.*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101A30,50:263D66,100:354D75&height=75&section=footer&text=LEARN%20✦%20BUILD%20✦%20EXPLORE&fontSize=17&fontColor=8FE8F2" width="100%" />
-
-</div>
